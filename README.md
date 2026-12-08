@@ -49,6 +49,16 @@
 
 ## Projects
 
+### [GETDDO](https://github.com/Uplus-GETDDO/getddo-be) | 출석·미션·게임 기반 이벤트 응모·추첨 플랫폼
+
+LG유플러스 멤버십 사용자가 출석·미션·게임으로 모은 응모권으로 이벤트에 응모하고 당첨 결과를 확인하는 서비스로, LG U+ 유레카 최종융합프로젝트 우수상을 받았습니다.  
+저는 백엔드 팀장으로 알림·게임·백오피스를 맡았습니다. 알림은 비동기 워커가 생성과 발송을 처리하고, 실패하면 자동 재시도 후 관리자가 복구할 수 있도록 구현했습니다. 발송 결과를 100건 단위 JDBC 묶음으로 저장해 DB 부하를 줄였습니다. 게임은 클라이언트 점수를 믿지 않고 저장된 seed와 입력 기록으로 서버가 점수를 다시 계산하도록 만들었습니다.
+
+- **담당:** 알림 비동기 생성·발송·재시도·최종 실패 복구, 게임 4종 서버 판정과 일일 보상, 관리자 사용자 조회, 배너 관리
+- **검증:** 1,000명 알림 발송 처리 중앙값 13.86초 → 1.06초, commit 1,062회 → 32회
+- **기술:** Java 21, Spring Boot, JPA, Spring JDBC, MySQL, Flyway, Testcontainers
+- **기여 내역:** [작성한 Pull Request 보기](https://github.com/Uplus-GETDDO/getddo-be/pulls?q=is%3Apr+author%3Aminggure)
+
 ### [CLUTCH](https://github.com/seok-cess/Clutch-BE) | 경기 이벤트 기반 선착순 쿠폰 서비스
 
 LoL 경기 중 특정 장면이 발생하면 한정 수량의 쿠폰이 열리는 서비스입니다.  
