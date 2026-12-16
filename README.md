@@ -16,6 +16,8 @@
 ### Web
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -39,6 +41,7 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge)
 
 ### Build & Collaboration
 
@@ -46,8 +49,19 @@
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## Projects
+
+### [BOCHO](https://github.com/minggure/bocho) | 서버 장애 감지·알림 서비스
+
+등록한 서버를 30초~하루 간격으로 확인해 연속 3번 실패하면 디스코드로 장애 알림, 살아나면 복구 알림을 보내는 개인 프로젝트로, 지금 실제 회사 운영 서버를 회사 PC에서 24시간 감시하고 있습니다.  
+스케줄러와 워커를 Kafka로 나눠 느린 서버가 있어도 확인 일정이 밀리지 않게 했고, 아웃박스와 DB 알림함으로 Kafka·디스코드·앱 재시작 중에도 알림이 사라지거나 두 번 가지 않게 했습니다. 감시하는 쪽의 인터넷이 끊긴 것과 대상 서버의 장애를 구분해 거짓 장애 알림을 막았습니다.
+
+- **담당:** 전체 설계·구현(백엔드·화면·배포), Docker Compose 24시간 운영 구성, GitHub Actions CI
+- **검증:** 모니터 1,000개 확인 시작 지연 p95 0.72초, 테스트 225개 CI, 인터넷 끊김 때 거짓 장애 알림 0건, Redis 정지 때 API 60~122초 → 4초
+- **기술:** Java 21, Spring Boot, Kafka, Redis, MySQL, React, Docker, GitHub Actions
+- **설계 문서:** [트러블슈팅 / 기술적 의사결정](https://github.com/minggure/bocho#7-트러블슈팅--기술적-의사결정)
 
 ### [GETDDO](https://github.com/Uplus-GETDDO/getddo-be) | 출석·미션·게임 기반 이벤트 응모·추첨 플랫폼
 
