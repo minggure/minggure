@@ -63,7 +63,7 @@
 - **기술:** Java 21, Spring Boot, Kafka, Redis, MySQL, React, Docker, GitHub Actions
 - **설계 문서:** [트러블슈팅 / 기술적 의사결정](https://github.com/minggure/bocho#트러블슈팅)
 
-### [GETDDO](https://github.com/Uplus-GETDDO/getddo-be) | 출석·미션·게임 기반 이벤트 응모·추첨 플랫폼
+### <img src="https://raw.githubusercontent.com/minggure/minggure/main/assets/icons/getddo.png" alt="" width="22" height="22"> [GETDDO](https://github.com/Uplus-GETDDO/getddo-be) | 출석·미션·게임 기반 이벤트 응모·추첨 플랫폼
 
 LG유플러스 멤버십 사용자가 출석·미션·게임으로 모은 응모권으로 이벤트에 응모하고 당첨 결과를 확인하는 서비스로, LG U+ 유레카 최종융합프로젝트 우수상을 받았습니다.  
 저는 백엔드 팀장으로 알림·게임·백오피스를 맡았습니다. 알림은 비동기 워커가 생성과 발송을 처리하고, 실패하면 자동 재시도 후 관리자가 복구할 수 있도록 구현했습니다. 발송 결과를 100건 단위 JDBC 묶음으로 저장해 DB 부하를 줄였습니다. 게임은 클라이언트 점수를 믿지 않고 저장된 seed와 입력 기록으로 서버가 점수를 다시 계산하도록 만들었습니다.
@@ -73,7 +73,7 @@ LG유플러스 멤버십 사용자가 출석·미션·게임으로 모은 응모
 - **기술:** Java 21, Spring Boot, JPA, Spring JDBC, MySQL, Flyway, Testcontainers
 - **기여 내역:** [작성한 Pull Request 보기](https://github.com/Uplus-GETDDO/getddo-be/pulls?q=is%3Apr+author%3Aminggure)
 
-### [CLUTCH](https://github.com/seok-cess/Clutch-BE) | 경기 이벤트 기반 선착순 쿠폰 서비스
+### <img src="https://raw.githubusercontent.com/minggure/minggure/main/assets/icons/clutch.png" alt="" width="22" height="22"> [CLUTCH](https://github.com/seok-cess/Clutch-BE) | 경기 이벤트 기반 선착순 쿠폰 서비스
 
 LoL 경기 중 특정 장면이 발생하면 한정 수량의 쿠폰이 열리는 서비스입니다.  
 저는 쿠폰 발급 백엔드를 맡아 Redis Lua로 재고 차감과 중복 신청을 한 번에 처리하고, 실제 발급 결과는 MySQL에 안전하게 남기도록 구현했습니다. Redis 장애 시 MySQL을 기준으로 재고를 복구하는 기능과, 요청이 몰릴 때 발생하던 DB 병목을 줄이는 작업도 진행했습니다.
@@ -83,7 +83,7 @@ LoL 경기 중 특정 장면이 발생하면 한정 수량의 쿠폰이 열리�
 - **기술:** Java 21, Spring Boot, MySQL, Redis Lua, Kafka, SSE, k6
 - **기여 내역:** [작성한 Pull Request 보기](https://github.com/seok-cess/Clutch-BE/pulls?q=is%3Apr+author%3Aminggure)
 
-### [Daenggo](https://github.com/meongkk/daenggo-BE) | 반려견 동반 생활 플랫폼
+### <img src="https://raw.githubusercontent.com/minggure/minggure/main/assets/icons/daenggo.png" alt="" width="22" height="22"> [Daenggo](https://github.com/meongkk/daenggo-BE) | 반려견 동반 생활 플랫폼
 
 반려견과 함께 갈 수 있는 장소를 찾고, 산책 기록과 커뮤니티를 이용할 수 있는 팀 프로젝트입니다.  
 저는 게시글과 댓글, 이미지 등록 기능을 구현하고 작성자만 글을 수정하거나 삭제할 수 있도록 권한을 검증했습니다. 팀원들이 같은 환경에서 서비스를 실행할 수 있도록 Docker 기반 실행 환경도 구성했습니다.
@@ -105,3 +105,9 @@ LoL 경기 중 특정 장면이 발생하면 한정 수량의 쿠폰이 열리�
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minggure/minggure/output/dist/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/minggure/minggure/output/dist/github-contribution-grid-snake.svg" />
 </picture>
+
+## Portfolio
+
+<a href="https://minggure.github.io/"><img alt="Portfolio | minggure.github.io" src="https://img.shields.io/badge/Portfolio-minggure.github.io-1e40af?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+
+프로젝트별 문제·해결·검증 결과를 한 페이지에 정리한 포트폴리오 사이트입니다.
