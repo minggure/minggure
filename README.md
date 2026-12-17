@@ -53,7 +53,7 @@
 
 ## Projects
 
-### [BOCHO](https://github.com/minggure/bocho) | 서버 장애 감지·알림 서비스
+### <img src="https://raw.githubusercontent.com/minggure/bocho/main/docs/assets/bocho-symbol.png" alt="" width="22" height="22"> [BOCHO](https://github.com/minggure/bocho) | 서버 장애 감지·알림 서비스
 
 등록한 서버를 30초~하루 간격으로 확인해 연속 3번 실패하면 디스코드로 장애 알림, 살아나면 복구 알림을 보내는 개인 프로젝트입니다.  
 스케줄러와 워커를 Kafka로 나눠 느린 서버가 있어도 확인 일정이 밀리지 않게 했고, 아웃박스와 DB 알림함으로 Kafka·디스코드·앱 재시작 중에도 알림이 사라지거나 두 번 가지 않게 했습니다. 감시하는 쪽의 인터넷이 끊긴 것과 대상 서버의 장애를 구분해 거짓 장애 알림을 막았습니다.
